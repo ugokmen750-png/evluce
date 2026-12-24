@@ -397,11 +397,13 @@ dd{margin:0;color:var(--mur2)}
 .alt__sosyal{display:flex;gap:18px}
 .alt__not{grid-column:1/-1;color:var(--s);font-size:.92rem;max-width:70em}
 
-/* yapan */
-.algow-credit-wrap{padding:15px 16px 14px;text-align:center;line-height:1}
-.algow-credit{display:inline-flex;align-items:center;gap:9px;padding:15px 8px;margin:-15px 0;font:600 10px/1 system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--mur2);text-decoration:none}
-.algow-credit:hover{color:var(--mur)}
-.algow-credit img{display:block;width:auto;height:15px}
+/* yapan: alt bölümün sağ altı */
+.alt__not{grid-column:1/4}
+.algow-credit{grid-column:4;justify-self:end;align-self:end;display:inline-flex;align-items:center;gap:12px;min-height:44px;margin-bottom:-10px;font-weight:600;font-size:.92rem;white-space:nowrap;color:var(--y);text-decoration:none}
+.algow-credit:hover span{text-decoration:underline;text-underline-offset:4px}
+.algow-credit img{display:block;width:auto;height:26px}
+[data-palet=renault] .algow-credit img{filter:brightness(0)}
+@media(max-width:1000px){.alt__not,.algow-credit{grid-column:1/-1}}
 
 /* marka perdesi */
 .perde{position:fixed;inset:0;z-index:80;visibility:hidden;pointer-events:none;color:var(--ry);overflow:hidden}
