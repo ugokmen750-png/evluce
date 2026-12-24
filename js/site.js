@@ -1,4 +1,4 @@
-window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"905462242411","z":{"evluce":["#0C2A63","#FFFFFF"],"gece":["#081A3D","#FFFFFF"],"ford":["#0B2FC0","#FFFFFF"],"chery":["#A00D20","#FFFFFF"],"omoda-jaecoo":["#0A4441","#F5F8F2"],"renault":["#F4D900","#0D0D0D"],"dacia":["#525A40","#FFFFFF"]},"araba":{"evluce":{"id":"ranger","w":1200,"h":532},"ford":{"id":"ranger","w":1200,"h":532},"chery":{"id":"tiggo-7","w":1200,"h":563},"omoda-jaecoo":{"id":"jaecoo-7","w":1052,"h":536},"renault":{"id":"renault5","w":1053,"h":453},"dacia":{"id":"stepway","w":1200,"h":532}}};
+window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"905462242411","z":{"evluce":["#0C2A63","#FFFFFF"],"gece":["#081A3D","#FFFFFF"],"ford":["#0B2FC0","#FFFFFF"],"chery":["#A00D20","#FFFFFF"],"omoda-jaecoo":["#0A4441","#F5F8F2"],"renault":["#F4D900","#0D0D0D"],"dacia":["#525A40","#FFFFFF"]},"araba":{"evluce":{"id":"ranger","w":1200,"h":532},"ford":{"id":"ranger","w":1200,"h":532},"chery":{"id":"tiggo-7","w":1200,"h":563},"omoda-jaecoo":{"id":"jaecoo-7","w":1052,"h":536},"renault":{"id":"renault5","w":1053,"h":453},"dacia":{"id":"stepway","w":1200,"h":532}},"sayfa":{"ford.html":["ford"],"chery.html":["chery"],"omoda-jaecoo.html":["omoda-jaecoo"],"renault.html":["renault"],"dacia.html":["dacia"],"ford-ranger.html":["ford","ranger",1200,532],"ford-ranger-raptor.html":["ford","ranger-raptor",1200,534],"ford-puma.html":["ford","puma",1200,507],"ford-puma-gen-e.html":["ford","puma-gen-e",1200,512],"ford-kuga.html":["ford","kuga",1200,544],"ford-focus.html":["ford","focus",1200,502],"ford-explorer.html":["ford","explorer",1200,555],"ford-capri.html":["ford","capri",1200,556],"ford-tourneo-custom.html":["ford","tourneo-custom",1200,538],"ford-tourneo-connect.html":["ford","tourneo-connect",1166,576],"ford-tourneo-courier.html":["ford","tourneo-courier",1200,594],"ford-transit-courier.html":["ford","transit-courier",1200,589],"chery-tiggo-7.html":["chery","tiggo-7",1200,563],"chery-tiggo-8.html":["chery","tiggo-8",1200,571],"jaecoo-7.html":["omoda-jaecoo","jaecoo-7",1052,536],"omoda-7.html":["omoda-jaecoo","omoda-7",1200,550],"omoda-5.html":["omoda-jaecoo","omoda-5",1200,566],"renault-clio.html":["renault","clio",1111,441],"renault-renault-5-e-tech.html":["renault","renault5",1053,453],"renault-megane-sedan.html":["renault","megane-sedan",1200,440],"renault-captur.html":["renault","captur",1180,475],"renault-duster.html":["renault","duster",1200,546],"renault-austral.html":["renault","austral",1200,472],"renault-boreal.html":["renault","boreal",1200,481],"renault-rafale.html":["renault","rafale",1200,445],"renault-scenic-e-tech.html":["renault","scenic",1200,486],"dacia-sandero-stepway.html":["dacia","stepway",1200,532],"dacia-jogger.html":["dacia","jogger",1200,532],"dacia-sandero.html":["dacia","sandero",1120,495],"dacia-logan.html":["dacia","logan",1200,507]}};
 /* Evlüce. window.EVLUCE derlemede başa eklenir. */
 (function () {
   "use strict";
@@ -28,37 +28,56 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
   /* ── marka perdesi: araba yeni rengi arkasından çekerek geçer, öbür sayfada perde aynı yöne açılır */
   var perde = $(".perde"), pi = $("i", perde), po = $(".perde__oto", perde), pl = $(".perde__logo", perde), gidiyor = false;
   function perdeSifir() { gidiyor = false; H.classList.remove("perdeli"); gsap.set([perde, pi, po, pl], { clearProps: "all" }); }
+  var dosya = function (yol) { return yol.split("/").pop() || "index.html"; }, neresi = function (yol) { return V.sayfa[dosya(yol)] || ["evluce"]; };
+  var burasi = neresi(location.pathname)[0], sakla = function (k, v) { try { sessionStorage.setItem(k, v); } catch (x) { /* özel pencere */ } };
   function perdeKapa(marka, url) {
     if (gidiyor) return; gidiyor = true;
-    var r = V.z[marka], a = V.araba[marka], W = innerWidth, en = Math.min(W * 0.76, 1080);
+    var r = V.z[marka], a = V.araba[marka], n = neresi(new URL(url).pathname), oz = n[1] ? { id: n[1], w: n[2], h: n[3] } : a, W = innerWidth, en = Math.min(W * 0.76, 1080);
     perde.style.setProperty("--r", r[0]); perde.style.setProperty("--ry", r[1]);
     $$(".mlogo", pl).forEach(function (l) { l.classList.toggle("var", l.classList.contains("perde__" + marka)); });
-    po.src = kaynak(a.id, "d03"); po.width = a.w; po.height = a.h;
-    try { sessionStorage.setItem("perde", marka); } catch (x) { /* özel pencere */ }
+    sakla("perde", marka);
+    if (az) { // hareketi azalt: araba geçmez, renk ve logo yumuşakça belirir
+      gsap.set(pi, { translate: "none", x: 0 }); gsap.set(pl, { opacity: 1 });
+      gsap.fromTo(perde, { visibility: "visible", opacity: 0 }, { opacity: 1, duration: 0.28, ease: "none", onComplete: function () { location.href = url; } }); return;
+    }
+    var koy = function (o) { po.src = kaynak(o.id, "d03"); po.width = o.w; po.height = o.h; }; koy(oz);
     var bekle = po.decode ? Promise.race([po.decode().catch(function () {}), new Promise(function (t) { setTimeout(t, 260); })]) : Promise.resolve();
     bekle.then(function () {
+      if (oz !== a && !(po.complete && po.naturalWidth)) koy(a); // o aracın karesi yetişmedi, markanın hazır aracı geçer
       gsap.set(perde, { visibility: "visible" }); gsap.set(po, { visibility: "visible", x: W });
       gsap.timeline({ onComplete: function () { location.href = url; } })
-        .fromTo(po, { x: W }, { x: -en * 1.06, duration: 0.86, ease: "power2.inOut" }, 0)
+        .fromTo(po, { x: W }, { x: -en * 1.06, duration: 1.05, ease: "power2.inOut" }, 0)
         .set(pi, { translate: "none", x: W }, 0)
-        .to(pi, { x: 0, duration: 0.86, ease: "power2.inOut", modifiers: { x: function () { return Math.max(0, gsap.getProperty(po, "x") + en * 0.86) + "px"; } } }, 0)
-        .fromTo(pl, { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 0.56);
-      setTimeout(function () { if (gidiyor) location.href = url; }, 1500);
+        .to(pi, { x: 0, duration: 1.05, ease: "power2.inOut", modifiers: { x: function () { return Math.max(0, gsap.getProperty(po, "x") + en * 0.86) + "px"; } } }, 0)
+        .fromTo(pl, { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 0.7);
+      setTimeout(function () { if (gidiyor) location.href = url; }, 1800);
     });
   }
   function perdeAc(son) {
     gsap.set(pi, { translate: "none", x: 0 });
-    gsap.timeline({ delay: 0.12, onComplete: perdeSifir })
+    if (az) { gsap.to(perde, { opacity: 0, duration: 0.32, delay: 0.25, ease: "none", onComplete: perdeSifir }); son(); return; }
+    gsap.timeline({ delay: 0.24, onComplete: perdeSifir })
       .to(pl, { opacity: 0, x: -90, duration: 0.3, ease: "power2.in" }, 0)
       .to(pi, { x: -innerWidth * 1.02, duration: 0.62, ease: "expo.inOut" }, 0.04).add(son, 0.2);
   }
   D.addEventListener("click", function (e) {
-    var a = e.target.closest("a[data-perde]"); if (!a || az || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-    if (a.getAttribute("aria-current") === "page") return;
-    if (a.dataset.perde === H.dataset.palet && !a.closest(".sekmeler")) return;
-    e.preventDefault(); perdeKapa(a.dataset.perde, a.href);
+    var a = e.target.closest("a[href]"); if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    if (a.target || a.origin !== location.origin || !/(\.html|\/)$/.test(a.pathname) || dosya(a.pathname) === dosya(location.pathname)) return;
+    var marka = neresi(a.pathname)[0]; if (marka === burasi && !a.closest(".sekmeler")) return; // aynı markanın içinde perde yok
+    e.preventDefault(); perdeKapa(marka, a.href);
   });
-  addEventListener("pageshow", function (e) { if (e.persisted) perdeSifir(); });
+  D.addEventListener("pointerover", function (e) { // geçecek arabanın karesi tıklamadan önce insin
+    var a = e.target.closest && e.target.closest("a[href]"), n = a && a.origin === location.origin && neresi(a.pathname);
+    if (n && n[1] && n[0] !== burasi) new Image().src = kaynak(n[1], "d03");
+  }, { passive: true });
+  addEventListener("pageshow", function (e) { // geri tuşuyla hazır sayfaya dönüş
+    if (!e.persisted) return;
+    var once = null; try { once = sessionStorage.getItem("marka"); sessionStorage.removeItem("perde"); } catch (x) { /* özel pencere */ }
+    perdeSifir(); sakla("marka", burasi); if (!once || once === burasi) return;
+    var r = V.z[burasi]; perde.style.setProperty("--r", r[0]); perde.style.setProperty("--ry", r[1]);
+    $$(".mlogo", pl).forEach(function (l) { l.classList.toggle("var", l.classList.contains("perde__" + burasi)); });
+    H.classList.add("perdeli"); perdeAc(function () {});
+  });
   if (!az) addEventListener("load", function () { (window.requestIdleCallback || setTimeout)(function () { Object.keys(V.araba).forEach(function (k) { new Image().src = kaynak(V.araba[k].id, "d03"); }); }); });
   var acikSekme = $(".sekme[aria-current]"); if (acikSekme) V.sekme = acikSekme.dataset.perde;
 
