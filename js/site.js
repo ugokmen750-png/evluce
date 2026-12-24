@@ -81,17 +81,7 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
   if (!az) addEventListener("load", function () { (window.requestIdleCallback || setTimeout)(function () { Object.keys(V.araba).forEach(function (k) { new Image().src = kaynak(V.araba[k].id, "d03"); }); }); });
   var acikSekme = $(".sekme[aria-current]"); if (acikSekme) V.sekme = acikSekme.dataset.perde;
 
-  /* ── araba dizisi: hepsi imlece doğru döner */
-  function diziKur(k) {
-    diziBas(k); if (k.closest(".sahne--ana")) return; // ana sayfada arabalar sabit durur
-    var L = $$("[data-oto]", k).map(function (a) { var im = $("img", a), o = { a: a, im: im, id: a.dataset.oto, b: +a.dataset.kare, s: 0, son: +a.dataset.kare, k: {} }; o.k[o.b] = im.src; return o; });
-    var hedef = 0, sahne = k.closest(".sahne");
-    L.forEach(function (o, i) { setTimeout(function () { [-2, -1, 1, 2].forEach(function (d) { var f = mod24(o.b + d), g = new Image(); g.src = kaynak(o.id, "d" + iki(f)); g.decode().then(function () { o.k[f] = g.src; }, function () {}); o["g" + d] = g; }); }, 900 + i * 160); });
-    if (az) return;
-    if (matchMedia("(hover:hover)").matches) { sahne.addEventListener("pointermove", function (e) { hedef = 1 - e.clientX / innerWidth * 2; }, { passive: true }); sahne.addEventListener("pointerleave", function () { hedef = 0; }); }
-    else gsap.to({ t: 0 }, { t: 1, duration: 7, repeat: -1, ease: "none", onUpdate: function () { hedef = Math.sin(this.progress() * Math.PI * 2) * 0.9; } });
-    gsap.ticker.add(function () { if (scrollY > innerHeight) return; L.forEach(function (o) { var h = hedef * 2; if (o.a.dataset.sinir === "1") h = Math.min(0, h); if (o.a.dataset.sinir === "2") h = Math.max(0, h); o.s += (h - o.s) * 0.075; var f = mod24(o.b + o.s); if (f !== o.son && o.k[f]) { o.im.src = o.k[f]; o.son = f; } }); });
-  }
+  /* ── araba dizisi: sabit durur, dönme yalnız 360 incelemede */
   // görsellerin saydam kenarları üst üste biner: imlecin altındaki gerçek araba alfa kanalından bulunur
   function diziBas(k) {
     var L = $$("[data-oto]", k).map(function (a) { return { a: a, im: $("img", a), z: +getComputedStyle(a).zIndex || 0 }; }).sort(function (p, q) { return q.z - p.z; });
@@ -264,14 +254,6 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
   var tur = $("[data-tur]");
   if (tur) $$("[data-tur-sec]", tur).forEach(function (b, i, l) { b.addEventListener("click", function () { var v = JSON.parse(b.dataset.turSec); bas(l, b); H.classList.add("boyali"); tur.dataset.palet = b.dataset.renk; setTimeout(function () { H.classList.remove("boyali"); }, 800); $("[data-tur-git]", tur).href = v.url; bakislar[0].ac(v, 23); bakislar[0].gorunum("dis"); }); });
 
-  /* ── kart: üstünde gezinince araba döner */
-  if (matchMedia("(hover:hover)").matches && !az) $$("[data-don]").forEach(function (k) {
-    var im = $("img", k), K = null, ilk = im.src, son = 0;
-    k.addEventListener("pointerenter", function () { if (!K) K = new Kareler(k.dataset.don, function () {}); });
-    k.addEventListener("pointermove", function (e) { var r = k.getBoundingClientRect(), f = mod24((0.5 - (e.clientX - r.left) / r.width) * -14), g = K && K.k[f]; if (g && f !== son) { im.src = g.src; son = f; } }, { passive: true });
-    k.addEventListener("pointerleave", function () { im.src = ilk; son = 0; });
-  });
-
   /* ── süzgeçler */
   var ar = $("[data-araclar]");
   if (ar) {
@@ -348,7 +330,7 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
 
   /* ── giriş ve kaydırma hareketleri */
   $$("[data-isiklar]").forEach(isiklar);
-  var dz = $("[data-dizi]"); if (dz) diziKur(dz);
+  var dz = $("[data-dizi]"); if (dz) diziBas(dz);
   function basla() {
     if (az) return;
     if (dz) diziGir(dz, 0.05);
