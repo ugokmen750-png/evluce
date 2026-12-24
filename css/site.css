@@ -422,6 +422,17 @@ dd{margin:0;color:var(--mur2)}
 .perdeli .perde i{translate:0 0}
 .perdeli .perde__logo{opacity:1}
 
+/* bölüm geçişi: iki şerit */
+.serit{position:fixed;inset:0;z-index:80;visibility:hidden;pointer-events:none;color:var(--ry);overflow:hidden}
+.serit i{position:absolute;left:-1px;right:-1px;top:0;height:50.2%;background:var(--r)}
+.serit i+i{top:auto;bottom:0}
+.serit s{position:absolute;left:0;right:0;top:calc(50% - 4px);height:8px;overflow:hidden;opacity:.5}
+.serit s::before{content:"";position:absolute;inset:0 -140px 0 0;background:repeating-linear-gradient(90deg,currentColor 0 80px,transparent 80px 140px);animation:yol .5s linear infinite}
+@keyframes yol{to{transform:translateX(-140px)}}
+.serit b{position:absolute;left:50%;top:50%;translate:-50% -50%;overflow:hidden;padding:.06em .32em .12em;background:var(--r);font:700 min(13vw,calc(118vw/var(--n)),190px)/1.05 "Barlow Semi Condensed",Barlow,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.serit b span{display:block}
+.seritli .serit{visibility:visible}
+
 /* açılış */
 .giris{position:fixed;inset:0;z-index:90;background:#03070F;color:#fff;overflow:hidden;cursor:pointer}
 .giris__oto{position:absolute;left:50%;top:54%;width:max(150vw,150vh*1.4);max-width:2600px;translate:-50% -50%}
@@ -440,7 +451,11 @@ dd{margin:0;color:var(--mur2)}
 @media(max-width:1000px){
   .ust__ac{display:block}
   .ust__menu{display:none;position:absolute;left:var(--kenar);right:var(--kenar);top:84px;flex-direction:column;padding:14px;border-radius:26px;background:#fff;color:var(--hy);box-shadow:0 30px 70px -20px rgb(5 14 36/.55)}
-  .menuacik .ust__menu{display:flex}
+  .menuacik .ust__menu{display:flex;animation:menuin .42s var(--bk) both}
+  .menuacik .ust__menu a{animation:menusatir .45s var(--bk) both;animation-delay:calc(60ms + var(--sn,0)*45ms)}
+  .ust__menu a:nth-child(2){--sn:1}.ust__menu a:nth-child(3){--sn:2}.ust__menu a:nth-child(4){--sn:3}.ust__menu a:nth-child(5){--sn:4}.ust__menu a:nth-child(6){--sn:5}
+  @keyframes menuin{from{clip-path:inset(0 0 100% 0 round 26px);translate:0 -14px}to{clip-path:inset(0 0 0 0 round 26px);translate:0 0}}
+  @keyframes menusatir{from{opacity:0;translate:34px 0}to{opacity:1;translate:0 0}}
   .ust__menu a{min-height:54px;padding:0 18px;font:600 1.5rem Barlow,sans-serif}
   .tanit,.servis,.kurucu,.otuz,.iletisim,.ikili,.kam--dev .kam__ic{grid-template-columns:1fr}
   .servis__yazi{padding:0 18px 22px}

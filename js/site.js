@@ -1,4 +1,4 @@
-window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"905462242411","z":{"evluce":["#0C2A63","#FFFFFF"],"gece":["#081A3D","#FFFFFF"],"ford":["#0B2FC0","#FFFFFF"],"chery":["#A00D20","#FFFFFF"],"omoda-jaecoo":["#0A4441","#F5F8F2"],"renault":["#F4D900","#0D0D0D"],"dacia":["#525A40","#FFFFFF"]},"araba":{"evluce":{"id":"ranger","w":1200,"h":532},"ford":{"id":"ranger","w":1200,"h":532},"chery":{"id":"tiggo-7","w":1200,"h":563},"omoda-jaecoo":{"id":"jaecoo-7","w":1052,"h":536},"renault":{"id":"renault5","w":1053,"h":453},"dacia":{"id":"stepway","w":1200,"h":532}},"sayfa":{"ford.html":["ford"],"chery.html":["chery"],"omoda-jaecoo.html":["omoda-jaecoo"],"renault.html":["renault"],"dacia.html":["dacia"],"ford-ranger.html":["ford","ranger",1200,532],"ford-ranger-raptor.html":["ford","ranger-raptor",1200,534],"ford-puma.html":["ford","puma",1200,507],"ford-puma-gen-e.html":["ford","puma-gen-e",1200,512],"ford-kuga.html":["ford","kuga",1200,544],"ford-focus.html":["ford","focus",1200,502],"ford-explorer.html":["ford","explorer",1200,555],"ford-capri.html":["ford","capri",1200,556],"ford-tourneo-custom.html":["ford","tourneo-custom",1200,538],"ford-tourneo-connect.html":["ford","tourneo-connect",1166,576],"ford-tourneo-courier.html":["ford","tourneo-courier",1200,594],"ford-transit-courier.html":["ford","transit-courier",1200,589],"chery-tiggo-7.html":["chery","tiggo-7",1200,563],"chery-tiggo-8.html":["chery","tiggo-8",1200,571],"jaecoo-7.html":["omoda-jaecoo","jaecoo-7",1052,536],"omoda-7.html":["omoda-jaecoo","omoda-7",1200,550],"omoda-5.html":["omoda-jaecoo","omoda-5",1200,566],"renault-clio.html":["renault","clio",1111,441],"renault-renault-5-e-tech.html":["renault","renault5",1053,453],"renault-megane-sedan.html":["renault","megane-sedan",1200,440],"renault-captur.html":["renault","captur",1180,475],"renault-duster.html":["renault","duster",1200,546],"renault-austral.html":["renault","austral",1200,472],"renault-boreal.html":["renault","boreal",1200,481],"renault-rafale.html":["renault","rafale",1200,445],"renault-scenic-e-tech.html":["renault","scenic",1200,486],"dacia-sandero-stepway.html":["dacia","stepway",1200,532],"dacia-jogger.html":["dacia","jogger",1200,532],"dacia-sandero.html":["dacia","sandero",1120,495],"dacia-logan.html":["dacia","logan",1200,507]}};
+window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"905462242411","z":{"evluce":["#0C2A63","#FFFFFF"],"gece":["#081A3D","#FFFFFF"],"ford":["#0B2FC0","#FFFFFF"],"chery":["#A00D20","#FFFFFF"],"omoda-jaecoo":["#0A4441","#F5F8F2"],"renault":["#F4D900","#0D0D0D"],"dacia":["#525A40","#FFFFFF"]},"araba":{"evluce":{"id":"ranger","w":1200,"h":532},"ford":{"id":"ranger","w":1200,"h":532},"chery":{"id":"tiggo-7","w":1200,"h":563},"omoda-jaecoo":{"id":"jaecoo-7","w":1052,"h":536},"renault":{"id":"renault5","w":1053,"h":453},"dacia":{"id":"stepway","w":1200,"h":532}},"sayfa":{"ford.html":["ford"],"chery.html":["chery"],"omoda-jaecoo.html":["omoda-jaecoo"],"renault.html":["renault"],"dacia.html":["dacia"],"ford-ranger.html":["ford","ranger",1200,532],"ford-ranger-raptor.html":["ford","ranger-raptor",1200,534],"ford-puma.html":["ford","puma",1200,507],"ford-puma-gen-e.html":["ford","puma-gen-e",1200,512],"ford-kuga.html":["ford","kuga",1200,544],"ford-focus.html":["ford","focus",1200,502],"ford-explorer.html":["ford","explorer",1200,555],"ford-capri.html":["ford","capri",1200,556],"ford-tourneo-custom.html":["ford","tourneo-custom",1200,538],"ford-tourneo-connect.html":["ford","tourneo-connect",1166,576],"ford-tourneo-courier.html":["ford","tourneo-courier",1200,594],"ford-transit-courier.html":["ford","transit-courier",1200,589],"chery-tiggo-7.html":["chery","tiggo-7",1200,563],"chery-tiggo-8.html":["chery","tiggo-8",1200,571],"jaecoo-7.html":["omoda-jaecoo","jaecoo-7",1052,536],"omoda-7.html":["omoda-jaecoo","omoda-7",1200,550],"omoda-5.html":["omoda-jaecoo","omoda-5",1200,566],"renault-clio.html":["renault","clio",1111,441],"renault-renault-5-e-tech.html":["renault","renault5",1053,453],"renault-megane-sedan.html":["renault","megane-sedan",1200,440],"renault-captur.html":["renault","captur",1180,475],"renault-duster.html":["renault","duster",1200,546],"renault-austral.html":["renault","austral",1200,472],"renault-boreal.html":["renault","boreal",1200,481],"renault-rafale.html":["renault","rafale",1200,445],"renault-scenic-e-tech.html":["renault","scenic",1200,486],"dacia-sandero-stepway.html":["dacia","stepway",1200,532],"dacia-jogger.html":["dacia","jogger",1200,532],"dacia-sandero.html":["dacia","sandero",1120,495],"dacia-logan.html":["dacia","logan",1200,507]},"ad":{"index.html":["Ana sayfa","evluce"],"araclar.html":["Araçlar","evluce"],"kampanyalar.html":["Kampanyalar","gece"],"hizmetler.html":["Servis","evluce"],"kurucumuz.html":["Kurucumuz","evluce"],"30-yil.html":["30. yıl","evluce"],"iletisim.html":["İletişim","evluce"],"ford.html":["Ford","ford"],"chery.html":["Chery","chery"],"omoda-jaecoo.html":["Omoda & Jaecoo","omoda-jaecoo"],"renault.html":["Renault","renault"],"dacia.html":["Dacia","dacia"],"ford-ranger.html":["Ranger","ford"],"ford-ranger-raptor.html":["Ranger Raptor","ford"],"ford-puma.html":["Puma","ford"],"ford-puma-gen-e.html":["Puma Gen-E","ford"],"ford-kuga.html":["Kuga","ford"],"ford-focus.html":["Focus","ford"],"ford-explorer.html":["Explorer","ford"],"ford-capri.html":["Capri","ford"],"ford-tourneo-custom.html":["Tourneo Custom","ford"],"ford-tourneo-connect.html":["Tourneo Connect","ford"],"ford-tourneo-courier.html":["Tourneo Courier","ford"],"ford-transit-courier.html":["Transit Courier","ford"],"chery-tiggo-7.html":["Tiggo 7","chery"],"chery-tiggo-8.html":["Tiggo 8","chery"],"jaecoo-7.html":["Jaecoo 7","omoda-jaecoo"],"omoda-7.html":["Omoda 7","omoda-jaecoo"],"omoda-5.html":["Omoda 5","omoda-jaecoo"],"renault-clio.html":["Clio","renault"],"renault-renault-5-e-tech.html":["Renault 5 E-Tech","renault"],"renault-megane-sedan.html":["Megane Sedan","renault"],"renault-captur.html":["Captur","renault"],"renault-duster.html":["Duster","renault"],"renault-austral.html":["Austral","renault"],"renault-boreal.html":["Boreal","renault"],"renault-rafale.html":["Rafale","renault"],"renault-scenic-e-tech.html":["Scenic E-Tech","renault"],"dacia-sandero-stepway.html":["Sandero Stepway","dacia"],"dacia-jogger.html":["Jogger","dacia"],"dacia-sandero.html":["Sandero","dacia"],"dacia-logan.html":["Logan","dacia"]}};
 /* Evlüce. window.EVLUCE derlemede başa eklenir. */
 (function () {
   "use strict";
@@ -60,11 +60,32 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
       .to(pl, { opacity: 0, x: -90, duration: 0.3, ease: "power2.in" }, 0)
       .to(pi, { x: -innerWidth * 1.02, duration: 0.62, ease: "expo.inOut" }, 0.04).add(son, 0.2);
   }
+  /* ── bölüm geçişi: logodaki iki şerit karşılıklı kapanır, yol çizgisinin üstünde bölümün adı belirir */
+  var serit = $(".serit"), sr = $$("i", serit), sc = $("s", serit), sb = $("b", serit), sy = $("span", sb);
+  function seritSifir() { gidiyor = false; H.classList.remove("seritli"); gsap.set([serit, sr, sc, sy], { clearProps: "all" }); gsap.set(sb, { clearProps: "opacity" }); }
+  function seritKapa(url) {
+    if (gidiyor) return; gidiyor = true;
+    var n = V.ad[dosya(new URL(url).pathname)] || ["Evlüce", "evluce"], r = V.z[n[1]], git_ = function () { location.href = url; };
+    serit.style.setProperty("--r", r[0]); serit.style.setProperty("--ry", r[1]); sy.textContent = n[0]; sb.style.setProperty("--n", Math.max(n[0].length, 6)); sakla("perde", "@");
+    gsap.set(serit, { visibility: "visible" });
+    if (az) { gsap.fromTo(serit, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "none", onComplete: git_ }); return; }
+    gsap.set(sy, { yPercent: 110 }); gsap.set(sb, { opacity: 0 }); // adın zemini şeritler kapanınca görünür
+    gsap.timeline({ onComplete: git_ })
+      .fromTo(sr[0], { xPercent: 101 }, { xPercent: 0, duration: 0.46, ease: "power2.inOut" }, 0).fromTo(sr[1], { xPercent: -101 }, { xPercent: 0, duration: 0.46, ease: "power2.inOut" }, 0.05).set(sb, { opacity: 1 }, 0.52)
+      .fromTo(sc, { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power3.out" }, 0.48).to(sy, { yPercent: 0, duration: 0.36, ease: "power4.out" }, 0.52).to({}, { duration: 0.08 });
+    setTimeout(function () { if (gidiyor) git_(); }, 1400);
+  }
+  function seritAc(son) {
+    if (az) { gsap.to(serit, { opacity: 0, duration: 0.3, delay: 0.2, ease: "none", onComplete: seritSifir }); son(); return; }
+    gsap.timeline({ delay: 0.2, onComplete: seritSifir })
+      .to(sy, { yPercent: -110, duration: 0.3, ease: "power3.in" }, 0).to(sc, { opacity: 0, duration: 0.16 }, 0.14).set(sb, { opacity: 0 }, 0.3)
+      .to(sr[0], { xPercent: -101, duration: 0.58, ease: "power3.inOut" }, 0.3).to(sr[1], { xPercent: 101, duration: 0.58, ease: "power3.inOut" }, 0.35).add(son, 0.46);
+  }
   D.addEventListener("click", function (e) {
     var a = e.target.closest("a[href]"); if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     if (a.target || a.origin !== location.origin || !/(\.html|\/)$/.test(a.pathname) || dosya(a.pathname) === dosya(location.pathname)) return;
-    var marka = neresi(a.pathname)[0]; if (marka === burasi && !a.closest(".sekmeler")) return; // aynı markanın içinde perde yok
-    e.preventDefault(); perdeKapa(marka, a.href);
+    var marka = neresi(a.pathname)[0]; e.preventDefault();
+    if (marka === burasi) seritKapa(a.href); else perdeKapa(marka, a.href); // marka değişiyorsa araba, aynı evin içindeyse şeritler
   });
   D.addEventListener("pointerover", function (e) { // geçecek arabanın karesi tıklamadan önce insin
     var a = e.target.closest && e.target.closest("a[href]"), n = a && a.origin === location.origin && neresi(a.pathname);
@@ -73,7 +94,8 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
   addEventListener("pageshow", function (e) { // geri tuşuyla hazır sayfaya dönüş
     if (!e.persisted) return;
     var once = null; try { once = sessionStorage.getItem("marka"); sessionStorage.removeItem("perde"); } catch (x) { /* özel pencere */ }
-    perdeSifir(); sakla("marka", burasi); if (!once || once === burasi) return;
+    perdeSifir(); seritSifir(); sakla("marka", burasi); sakla("yer", dosya(location.pathname)); if (!once) return;
+    if (once === burasi) { var n = V.ad[dosya(location.pathname)] || ["Evlüce", "evluce"], c = V.z[n[1]]; serit.style.setProperty("--r", c[0]); serit.style.setProperty("--ry", c[1]); sy.textContent = n[0]; sb.style.setProperty("--n", Math.max(n[0].length, 6)); H.classList.add("seritli"); seritAc(function () {}); return; }
     var r = V.z[burasi]; perde.style.setProperty("--r", r[0]); perde.style.setProperty("--ry", r[1]);
     $$(".mlogo", pl).forEach(function (l) { l.classList.toggle("var", l.classList.contains("perde__" + burasi)); });
     H.classList.add("perdeli"); perdeAc(function () {});
@@ -340,6 +362,15 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
     var kur = function () {
       $$("[data-bol]").forEach(function (x) { SplitText.create(x, { type: "lines", mask: "lines", linesClass: "satir", autoSplit: true, onSplit: function (o) { return gsap.from(o.lines, { yPercent: 105, duration: 0.85, ease: "power4.out", stagger: 0.09, scrollTrigger: { trigger: x, start: "top 90%" } }); } }); });
       $$(".kapilar__izgara,.kartlar,.galeri,.isler,.adresler,.kamlar,.boyalar").forEach(function (g) { if (g.closest(".bolum--ilk")) return; gsap.from(g.children, { y: 70, opacity: 0, duration: 0.9, ease: "power3.out", stagger: 0.07, clearProps: "transform,opacity", scrollTrigger: { trigger: g, start: "top 86%" } }); });
+      var gel = function (k, l, o, bas_) { if (l.length) gsap.from(l, Object.assign({ duration: 0.95, ease: "power4.out", stagger: 0.08, scrollTrigger: { trigger: k, start: bas_ || "top 86%" } }, o)); };
+      $$(".tur,.pano,.yardim,.soz,.kiyas,.detay__ic,.cagri").forEach(function (p) { gel(p, [p], { y: 110, scale: 0.93, opacity: 0, transformOrigin: "50% 0%", clearProps: "transform,opacity" }); }); // paneller derinden gelir
+      $$(".servis .kare,.uygulama figure,.kurucu figure").forEach(function (f) { // fotoğraflar şerit gibi soldan açılır
+        gel(f, [f], { clipPath: "inset(0% 100% 0% 0%)", duration: 1.15, ease: "expo.inOut", clearProps: "clipPath" }); var g = $("img", f); if (g) gel(f, [g], { scale: 1.22, duration: 1.5, clearProps: "transform" });
+      });
+      $$(".servis__yazi,.yardim").forEach(function (k) { gel(k, Array.from(k.children), { y: 46, opacity: 0, delay: 0.12, clearProps: "transform,opacity" }, "top 80%"); });
+      $$(".omur__liste article").forEach(function (k) { gel(k, Array.from(k.children), { x: 70, opacity: 0, clearProps: "transform,opacity" }, "top 84%"); });
+      $$(".bolum:not(.bolum--ilk)>.buyuk,.tanit .buyuk,.bolum:not(.bolum--ilk)>.dip,.indir,.kiyas__etiket").forEach(function (p) { gel(p, [p], { y: 36, opacity: 0, clearProps: "transform,opacity" }, "top 92%"); });
+      $$(".alt").forEach(function (k) { gel(k, $$(".alt__ic>*", k), { y: 54, opacity: 0, clearProps: "transform,opacity" }, "top 88%"); });
       $$(".kam__oto").forEach(function (o) { gsap.from(o, { xPercent: 45, duration: 1.2, ease: "power4.out", scrollTrigger: { trigger: o.closest(".kam"), start: "top 82%" } }); });
       $$("[data-surer] img").forEach(function (o, i) { gsap.from(o, { xPercent: 60, duration: 1.3, ease: "power4.out", scrollTrigger: { trigger: o.closest("a"), start: "top 80%" } }); });
       $$("[data-otuz]").forEach(function (o) { ScrollTrigger.create({ trigger: o, start: "top 85%", once: true, onEnter: function () { otuz(o); } }); });
@@ -348,6 +379,7 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
     if (D.fonts && D.fonts.ready) D.fonts.ready.then(kur); else kur();
   }
   if (H.classList.contains("perdeli")) perdeAc(basla);
+  else if (H.classList.contains("seritli")) seritAc(basla);
   else if (H.classList.contains("acilista") && $(".sahne--ana")) giris(basla);
   else basla();
 })();
