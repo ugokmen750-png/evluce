@@ -1,4 +1,4 @@
-window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"905462242411","z":{"evluce":["#0C2A63","#FFFFFF"],"gece":["#081A3D","#FFFFFF"],"ford":["#0B2FC0","#FFFFFF"],"chery":["#A00D20","#FFFFFF"],"omoda-jaecoo":["#0A4441","#F5F8F2"],"renault":["#F4D900","#0D0D0D"],"dacia":["#525A40","#FFFFFF"]},"araba":{"evluce":{"id":"ranger","w":1200,"h":532},"ford":{"id":"ranger","w":1200,"h":532},"chery":{"id":"tiggo-7","w":1200,"h":563},"omoda-jaecoo":{"id":"jaecoo-7","w":1052,"h":536},"renault":{"id":"renault5","w":1053,"h":453},"dacia":{"id":"stepway","w":1200,"h":532}},"sayfa":{"ford.html":["ford"],"chery.html":["chery"],"omoda-jaecoo.html":["omoda-jaecoo"],"renault.html":["renault"],"dacia.html":["dacia"],"ford-ranger.html":["ford","ranger",1200,532],"ford-ranger-raptor.html":["ford","ranger-raptor",1200,534],"ford-puma.html":["ford","puma",1200,507],"ford-puma-gen-e.html":["ford","puma-gen-e",1200,512],"ford-kuga.html":["ford","kuga",1200,544],"ford-focus.html":["ford","focus",1200,502],"ford-explorer.html":["ford","explorer",1200,555],"ford-capri.html":["ford","capri",1200,556],"ford-tourneo-custom.html":["ford","tourneo-custom",1200,538],"ford-tourneo-connect.html":["ford","tourneo-connect",1166,576],"ford-tourneo-courier.html":["ford","tourneo-courier",1200,594],"ford-transit-courier.html":["ford","transit-courier",1200,589],"chery-tiggo-7.html":["chery","tiggo-7",1200,563],"chery-tiggo-8.html":["chery","tiggo-8",1200,571],"jaecoo-7.html":["omoda-jaecoo","jaecoo-7",1052,536],"omoda-7.html":["omoda-jaecoo","omoda-7",1200,550],"omoda-5.html":["omoda-jaecoo","omoda-5",1200,566],"renault-clio.html":["renault","clio",1111,441],"renault-renault-5-e-tech.html":["renault","renault5",1053,453],"renault-megane-sedan.html":["renault","megane-sedan",1200,440],"renault-captur.html":["renault","captur",1180,475],"renault-duster.html":["renault","duster",1200,546],"renault-austral.html":["renault","austral",1200,472],"renault-boreal.html":["renault","boreal",1200,481],"renault-rafale.html":["renault","rafale",1200,445],"renault-scenic-e-tech.html":["renault","scenic",1200,486],"dacia-sandero-stepway.html":["dacia","stepway",1200,532],"dacia-jogger.html":["dacia","jogger",1200,532],"dacia-sandero.html":["dacia","sandero",1120,495],"dacia-logan.html":["dacia","logan",1200,507]},"ad":{"index.html":["Ana sayfa","evluce"],"araclar.html":["Araçlar","evluce"],"kampanyalar.html":["Kampanyalar","gece"],"hizmetler.html":["Servis","evluce"],"kurucumuz.html":["Kurucumuz","evluce"],"30-yil.html":["30. yıl","evluce"],"iletisim.html":["İletişim","evluce"],"ford.html":["Ford","ford"],"chery.html":["Chery","chery"],"omoda-jaecoo.html":["Omoda & Jaecoo","omoda-jaecoo"],"renault.html":["Renault","renault"],"dacia.html":["Dacia","dacia"],"ford-ranger.html":["Ranger","ford"],"ford-ranger-raptor.html":["Ranger Raptor","ford"],"ford-puma.html":["Puma","ford"],"ford-puma-gen-e.html":["Puma Gen-E","ford"],"ford-kuga.html":["Kuga","ford"],"ford-focus.html":["Focus","ford"],"ford-explorer.html":["Explorer","ford"],"ford-capri.html":["Capri","ford"],"ford-tourneo-custom.html":["Tourneo Custom","ford"],"ford-tourneo-connect.html":["Tourneo Connect","ford"],"ford-tourneo-courier.html":["Tourneo Courier","ford"],"ford-transit-courier.html":["Transit Courier","ford"],"chery-tiggo-7.html":["Tiggo 7","chery"],"chery-tiggo-8.html":["Tiggo 8","chery"],"jaecoo-7.html":["Jaecoo 7","omoda-jaecoo"],"omoda-7.html":["Omoda 7","omoda-jaecoo"],"omoda-5.html":["Omoda 5","omoda-jaecoo"],"renault-clio.html":["Clio","renault"],"renault-renault-5-e-tech.html":["Renault 5 E-Tech","renault"],"renault-megane-sedan.html":["Megane Sedan","renault"],"renault-captur.html":["Captur","renault"],"renault-duster.html":["Duster","renault"],"renault-austral.html":["Austral","renault"],"renault-boreal.html":["Boreal","renault"],"renault-rafale.html":["Rafale","renault"],"renault-scenic-e-tech.html":["Scenic E-Tech","renault"],"dacia-sandero-stepway.html":["Sandero Stepway","dacia"],"dacia-jogger.html":["Jogger","dacia"],"dacia-sandero.html":["Sandero","dacia"],"dacia-logan.html":["Logan","dacia"]}};
+window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"905462242411","z":{"evluce":["#0C2A63","#FFFFFF"],"gece":["#081A3D","#FFFFFF"],"ford":["#0B2FC0","#FFFFFF"],"chery":["#A00D20","#FFFFFF"],"omoda-jaecoo":["#0A4441","#F5F8F2"],"renault":["#F4D900","#0D0D0D"],"dacia":["#525A40","#FFFFFF"]},"araba":{"evluce":{"id":"ranger","w":1224,"h":620},"ford":{"id":"ranger","w":1224,"h":620},"chery":{"id":"tiggo-7","w":1200,"h":563},"omoda-jaecoo":{"id":"jaecoo-7","w":1052,"h":536},"renault":{"id":"renault5","w":1053,"h":453},"dacia":{"id":"stepway","w":1200,"h":532}},"sayfa":{"ford.html":["ford"],"chery.html":["chery"],"omoda-jaecoo.html":["omoda-jaecoo"],"renault.html":["renault"],"dacia.html":["dacia"],"ford-ranger.html":["ford","ranger",1224,620],"ford-ranger-raptor.html":["ford","ranger-raptor",1224,620],"ford-puma.html":["ford","puma",1200,507],"ford-puma-gen-e.html":["ford","puma-gen-e",1200,512],"ford-kuga.html":["ford","kuga",1200,544],"ford-focus.html":["ford","focus",1200,502],"ford-explorer.html":["ford","explorer",1200,555],"ford-capri.html":["ford","capri",1200,556],"ford-tourneo-custom.html":["ford","tourneo-custom",1200,538],"ford-tourneo-connect.html":["ford","tourneo-connect",1166,576],"ford-tourneo-courier.html":["ford","tourneo-courier",1200,594],"ford-transit-courier.html":["ford","transit-courier",1200,589],"chery-tiggo-7.html":["chery","tiggo-7",1200,563],"chery-tiggo-8.html":["chery","tiggo-8",1200,571],"jaecoo-7.html":["omoda-jaecoo","jaecoo-7",1052,536],"omoda-7.html":["omoda-jaecoo","omoda-7",1200,550],"omoda-5.html":["omoda-jaecoo","omoda-5",1200,566],"renault-clio.html":["renault","clio",1111,441],"renault-renault-5-e-tech.html":["renault","renault5",1053,453],"renault-megane-sedan.html":["renault","megane-sedan",1200,440],"renault-captur.html":["renault","captur",1180,475],"renault-duster.html":["renault","duster",1200,546],"renault-austral.html":["renault","austral",1200,472],"renault-boreal.html":["renault","boreal",1200,481],"renault-rafale.html":["renault","rafale",1200,445],"renault-scenic-e-tech.html":["renault","scenic",1200,486],"dacia-sandero-stepway.html":["dacia","stepway",1200,532],"dacia-jogger.html":["dacia","jogger",1200,532],"dacia-sandero.html":["dacia","sandero",1120,495],"dacia-logan.html":["dacia","logan",1200,507]},"ad":{"index.html":["Ana sayfa","evluce"],"araclar.html":["Araçlar","evluce"],"kampanyalar.html":["Kampanyalar","gece"],"hizmetler.html":["Servis","evluce"],"kurucumuz.html":["Kurucumuz","evluce"],"30-yil.html":["30. yıl","evluce"],"iletisim.html":["İletişim","evluce"],"ford.html":["Ford","ford"],"chery.html":["Chery","chery"],"omoda-jaecoo.html":["Omoda & Jaecoo","omoda-jaecoo"],"renault.html":["Renault","renault"],"dacia.html":["Dacia","dacia"],"ford-ranger.html":["Ranger","ford"],"ford-ranger-raptor.html":["Ranger Raptor","ford"],"ford-puma.html":["Puma","ford"],"ford-puma-gen-e.html":["Puma Gen-E","ford"],"ford-kuga.html":["Kuga","ford"],"ford-focus.html":["Focus","ford"],"ford-explorer.html":["Explorer","ford"],"ford-capri.html":["Capri","ford"],"ford-tourneo-custom.html":["Tourneo Custom","ford"],"ford-tourneo-connect.html":["Tourneo Connect","ford"],"ford-tourneo-courier.html":["Tourneo Courier","ford"],"ford-transit-courier.html":["Transit Courier","ford"],"chery-tiggo-7.html":["Tiggo 7","chery"],"chery-tiggo-8.html":["Tiggo 8","chery"],"jaecoo-7.html":["Jaecoo 7","omoda-jaecoo"],"omoda-7.html":["Omoda 7","omoda-jaecoo"],"omoda-5.html":["Omoda 5","omoda-jaecoo"],"renault-clio.html":["Clio","renault"],"renault-renault-5-e-tech.html":["Renault 5 E-Tech","renault"],"renault-megane-sedan.html":["Megane Sedan","renault"],"renault-captur.html":["Captur","renault"],"renault-duster.html":["Duster","renault"],"renault-austral.html":["Austral","renault"],"renault-boreal.html":["Boreal","renault"],"renault-rafale.html":["Rafale","renault"],"renault-scenic-e-tech.html":["Scenic E-Tech","renault"],"dacia-sandero-stepway.html":["Sandero Stepway","dacia"],"dacia-jogger.html":["Jogger","dacia"],"dacia-sandero.html":["Sandero","dacia"],"dacia-logan.html":["Logan","dacia"]}};
 /* Evlüce. window.EVLUCE derlemede başa eklenir. */
 (function () {
   "use strict";
@@ -145,19 +145,22 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
   }
 
   /* ── kareler: önce seyrek, sonra araları */
-  function Kareler(id, ilerle, once) {
-    var self = this, sira = [once || 0]; [6, 3, 1].forEach(function (a) { for (var i = 0; i < 24; i += a) { var y = (sira[0] + i) % 24; if (sira.indexOf(y) < 0) sira.push(y); } });
+  function Kareler(id, ilerle, once, N, on) {
+    N = N || 24; on = on || "d"; this.N = N;
+    var self = this, sira = [once || 0]; [6, 3, 1].forEach(function (a) { for (var i = 0; i < N; i += a) { var y = (sira[0] + i) % N; if (sira.indexOf(y) < 0) sira.push(y); } });
     this.k = []; this.n = 0; this.bitti = false;
-    var al = function () { if (self.bitti || !sira.length) return; var i = sira.shift(), g = new Image(), bit = function () { if (g.naturalWidth) { self.k[i] = g; g.decode().catch(function () {}); } self.n++; if (!self.bitti) ilerle(self.n); al(); }; g.onload = g.onerror = bit; g.src = kaynak(id, "d" + iki(i)); };
+    var al = function () { if (self.bitti || !sira.length) return; var i = sira.shift(), g = new Image(), bit = function () { if (g.naturalWidth) { self.k[i] = g; g.decode().catch(function () {}); } self.n++; if (!self.bitti) ilerle(self.n); al(); }; g.onload = g.onerror = bit; g.src = kaynak(id, on + iki(i)); };
     for (var j = 0; j < 6; j++) al();
   }
-  Kareler.prototype.bul = function (i) { for (var d = 0; d < 13; d++) { var a = this.k[(i + d) % 24] || this.k[(i - d + 24) % 24]; if (a) return a; } };
+  Kareler.prototype.bul = function (i) { for (var N = this.N, d = 0; d <= N / 2; d++) { var a = this.k[(i + d) % N] || this.k[(i - d + N) % N]; if (a) return a; } };
 
   /* ── 360 inceleme: dış kareler · iç küre · iç fotoğraflar arasında gezinti */
   function Bakis(kok) {
     var v = JSON.parse(kok.dataset.bak), sh = $(".bak__alan", kok), cv = $("canvas", kok), cx = cv.getContext("2d"), kup = $(".kup", kok), kic = $(".kup__ic", kok), yuz = $$("img", kic), yuk = $(".bak__yuk", kok), ipu = $(".bak__ipucu", kok), gor = $$("[data-gor]", kok), aci = $(".acilar", kok), arac = !!kok.closest(".sahne--arac");
     var K = null, me = this, a = 0, hed = null, hiz = 0, z = 1, zh = 1, yaw = 0, yh = null, pit = 0, ph = 0, hy = 0, hp = 0, mod = "dis", tut = null, kirli = true, jeton = 0, gorundu = false, renk = null, onceki = null, boya = 1;
-    var F = [], fi = 0, fx = 0, fh = 0, eski = null, gecis = 1, on_ = "i1";
+    var F = [], fi = 0, fx = 0, fh = 0, eski = null, gecis = 1, on_ = "i1", T = null, ta = 0, th = null, tv = 0;
+    /* açı birimi hep 24'lük; gerçek çekimli araçlarda 36 kare var */
+    var sayi = function () { return v.kare36 ? 36 : 24; }, sira_ = function (x) { return v.kare36 ? ((Math.round(x * 1.5 + 0.05) % 36) + 36) % 36 : mod24(x); }, kareler = function (id, f, o) { return new Kareler(id, f, o, sayi(), v.kare36 ? "e" : "d"); };
     var boy = function () { var r = Math.min(devicePixelRatio || 1, 2); cv.width = sh.clientWidth * r; cv.height = sh.clientHeight * r; kirli = true; };
     new ResizeObserver(boy).observe(sh);
     var yukle = function (t) { yuk.textContent = t || ""; };
@@ -166,7 +169,8 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
       if (mod === "kup") { var f = Math.max(sh.clientWidth * 0.46, sh.clientHeight * 0.62) * z; kup.style.perspective = f + "px"; kic.style.transform = "translateZ(" + f + "px) rotateX(" + pit + "deg) rotateY(" + yaw + "deg)"; return; }
       cx.clearRect(0, 0, cv.width, cv.height); cx.imageSmoothingQuality = "high";
       if (mod === "foto") { if (gecis < 1 && eski) foto(eski.g, eski.x, 1); if (F[fi]) foto(F[fi], fx, gecis); return; }
-      var n = mod24(a), g = K && K.bul(n), e = null;
+      if (mod === "tur") { var t = T && T.bul(((Math.round(ta) % 36) + 36) % 36); if (t) { var q = Math.max(cv.width / t.width, cv.height / t.height) * z; cx.drawImage(t, (cv.width - t.width * q) / 2, (cv.height - t.height * q) / 2, t.width * q, t.height * q); } return; }
+      var n = sira_(a), g = K && K.bul(n), e = null;
       if (onceki) { e = onceki.bul(n); if (K.k[n] && e) { boya = az ? 1 : Math.min(1, boya + 0.07); kirli = true; } else if (e) { g = e; e = null; } if (boya === 1) onceki = e = null; }
       if (!g) return;
       var ust = arac ? 0.2 : 0.03, alt = 0.05, dar = sh.clientWidth < 700, pay = arac ? (dar ? 150 : 84) / sh.clientHeight : 0, bos = 1 - ust - alt - pay;
@@ -181,6 +185,9 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
         if (hed !== null && !tut) { a += (hed - a) * 0.11; if (Math.abs(hed - a) < 0.02) { a = hed; hed = null; } kirli = true; }
         else if (!tut && Math.abs(hiz) > 0.004) { a += hiz; hiz *= 0.94; kirli = true; if (v.otur && Math.abs(hiz) < 0.07) { hiz = 0; hed = Math.round(a / 3) * 3; } }
         else if (!tut && v.otur && Math.abs(a / 3 - Math.round(a / 3)) > 0.01) hed = Math.round(a / 3) * 3;
+      } else if (mod === "tur" && !tut) {
+        if (th !== null) { ta += (th - ta) * 0.1; if (Math.abs(th - ta) < 0.05) { ta = th; th = null; } kirli = true; }
+        else if (Math.abs(tv) > 0.01) { ta += tv; tv *= 0.92; kirli = true; }
       } else if (mod === "kup" && !tut) {
         if (yh !== null) { yaw += (yh - yaw) * 0.09; pit += (ph - pit) * 0.09; if (Math.abs(yh - yaw) < 0.1) yh = null; kirli = true; }
         else if (Math.abs(hy) > 0.01 || Math.abs(hp) > 0.01) { yaw += hy; pit = Math.max(-80, Math.min(80, pit + hp)); hy *= 0.93; hp *= 0.93; kirli = true; }
@@ -190,10 +197,11 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
     });
     function fotoGec(yon, i, x) { if (!F.length) return; eski = { g: F[fi], x: fx }; fi = i === undefined ? (fi + yon + F.length) % F.length : i; fx = x === undefined ? -yon : x; fh = 0; gecis = az ? 1 : 0; if (!az) gsap.to({ t: 0 }, { t: 1, duration: 0.45, ease: "power2.out", onUpdate: function () { gecis = this.targets()[0].t; kirli = true; } }); acBas(); kirli = true; }
     function acBas() { if (mod === "foto") $$("button", aci).forEach(function (b, i) { b.setAttribute("aria-pressed", i === fi); }); }
-    sh.addEventListener("pointerdown", function (e) { if (e.button) return; tut = { x: e.clientX, y: e.clientY, tas: 0 }; hed = yh = null; hiz = hy = hp = fh = 0; sh.setPointerCapture(e.pointerId); ipu.classList.add("git"); });
+    sh.addEventListener("pointerdown", function (e) { if (e.button) return; tut = { x: e.clientX, y: e.clientY, tas: 0 }; hed = yh = th = null; hiz = hy = hp = fh = tv = 0; sh.setPointerCapture(e.pointerId); ipu.classList.add("git"); });
     sh.addEventListener("pointermove", function (e) {
       if (!tut) return; var dx = e.clientX - tut.x, dy = e.clientY - tut.y; tut.x = e.clientX; tut.y = e.clientY;
       if (mod === "kup") { var k = 0.11 / z * (1000 / Math.max(sh.clientWidth, 600)); hy = -dx * k; hp = dy * k; yaw += hy; pit = Math.max(-80, Math.min(80, pit + hp)); hy = Math.max(-2.5, Math.min(2.5, hy)); hp = Math.max(-1.5, Math.min(1.5, hp)); }
+      else if (mod === "tur") { tv = -dx / Math.max(sh.clientWidth, 600) * 22 / z; ta += tv; tv = Math.max(-0.8, Math.min(0.8, tv)); }
       else if (mod === "foto") {
         var g = F[fi]; if (!g) return; var r = cv.width / sh.clientWidth, yol = (g.width * Math.max(cv.width / g.width, cv.height / g.height) * 1.12 * z - cv.width) / 2 / r; fh = -dx / Math.max(yol, 60); fx += fh;
         if (Math.abs(fx) > 1) { tut.tas += Math.abs(dx); fx = Math.sign(fx); if (tut.tas > 70) { tut.tas = 0; fotoGec(Math.sign(fx)); } }
@@ -201,10 +209,10 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
       } else { hiz = dx / sh.clientWidth * 26 / Math.sqrt(z); a += hiz; hiz = Math.max(-0.7, Math.min(0.7, hiz)); }
       kirli = true;
     });
-    ["pointerup", "pointercancel", "lostpointercapture"].forEach(function (t) { sh.addEventListener(t, function () { tut = null; if (az) hiz = hy = hp = fh = 0; }); });
+    ["pointerup", "pointercancel", "lostpointercapture"].forEach(function (t) { sh.addEventListener(t, function () { tut = null; if (az) hiz = hy = hp = fh = tv = 0; }); });
     sh.addEventListener("keydown", function (e) {
       var y = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key];
-      if (y) { e.preventDefault(); ipu.classList.add("git"); hed = yh = null; if (mod === "kup") { yaw += y[0] * 9; pit = Math.max(-80, Math.min(80, pit + y[1] * 7)); } else if (mod === "foto") { if (y[0]) { if (Math.abs(fx + y[0] * 0.25) > 1.01) fotoGec(y[0]); else fx += y[0] * 0.25; } } else if (v.otur) don(Math.round(a / 3) * 3 + y[0] * 3); else a += y[0]; kirli = true; }
+      if (y) { e.preventDefault(); ipu.classList.add("git"); hed = yh = th = null; if (mod === "tur") ta += y[0]; else if (mod === "kup") { yaw += y[0] * 9; pit = Math.max(-80, Math.min(80, pit + y[1] * 7)); } else if (mod === "foto") { if (y[0]) { if (Math.abs(fx + y[0] * 0.25) > 1.01) fotoGec(y[0]); else fx += y[0] * 0.25; } } else if (v.otur) don(Math.round(a / 3) * 3 + y[0] * 3); else a += y[0]; kirli = true; }
       if (e.key === "+" || e.key === "=") yak(1); if (e.key === "-") yak(-1);
     });
     var yak = function (d) { zh = Math.max(mod === "kup" ? 0.8 : 1, Math.min(2, zh + d * 0.25)); };
@@ -217,11 +225,17 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
       var j = ++jeton; on_ = g; yukle("Kapı açılıyor…"); kup.style.opacity = 0; yh = null; yaw = 0; pit = g === "i5" ? -8 : v.egim || -15; hy = hp = 0;
       Promise.all(yuz.map(function (m, i) { m.src = kaynak(v.id, g + i); return Promise.race([m.decode().catch(function () {}), new Promise(function (r) { var t = function () { setTimeout(r, 500); }; if (m.complete) t(); else m.onload = m.onerror = t; })]); })).then(function () { if (j !== jeton) return; yukle(); kirli = true; if (az) { kup.style.opacity = 1; return; } gsap.fromTo(kup, { opacity: 0 }, { opacity: 1, duration: 0.5 }); z = 1.5; zh = 1; });
     }
+    function turDon(f) { var d = ((f - ta) % 36 + 36) % 36; if (d > 18) d -= 36; tv = 0; th = ta + d; if (az) { ta = th; th = null; } kirli = true; }
     function gorunum(g, n) {
       var ic = g === "ic" && v.ic; mod = ic ? v.ic : "dis"; jeton++; bas(gor, gor.filter(function (b) { return b.dataset.gor === (ic ? "ic" : "dis"); })[0]);
       z = zh = 1; hiz = hy = hp = fh = 0; kok.classList.toggle("icerde", !!ic); kup.hidden = mod !== "kup"; cv.style.visibility = mod === "kup" ? "hidden" : ""; kirli = true; yukle();
       $("span", ipu).textContent = ic ? "Sürükleyip bakının" : "Sürükleyip çevirin";
-      if (mod === "dis") { if (K && K.n < 24) yukle("Araba geliyor…"); aciYaz([["Ön", 21], ["Çapraz", 0], ["Yan", 3], ["Arka", 9]], don); if (n !== undefined) don(n); return; }
+      if (mod === "dis") { if (K && K.n < K.N) yukle("Araba geliyor…"); aciYaz([["Ön", 21], ["Çapraz", 0], ["Yan", 3], ["Arka", 9]], don); if (n !== undefined) don(n); return; }
+      if (mod === "tur") {
+        aciYaz([["Direksiyon", 1], ["Orta konsol", 28], ["Yolcu tarafı", 21], ["Koltuklar", 12]], turDon); ta = 1; th = null; tv = 0;
+        if (!T || T.id !== v.id) { if (T) T.bitti = true; var id = v.id; T = new Kareler(id, function (n) { kirli = true; if (mod === "tur" && T && T.id === id) yukle(n < 5 ? "Kapı açılıyor…" : ""); }, 1, 36, "c"); T.id = id; yukle("Kapı açılıyor…"); }
+        if (!az) z = 1.25; return;
+      }
       if (mod === "kup") {
         var l = [["Ön konsol", [0, v.egim || -15]], ["Yolcu tarafı", [70, -12]], ["Arka taraf", [180, -14]], ["Tavan", [0, 55]]]; if (v.yolcu) l.push(["Arka koltuktan", "i5"]);
         aciYaz(l, function (x) { if (x === "i5") kupAc("i5"); else if (on_ === "i5") kupAc("i1"); else bak_(x[0], x[1]); }); kupAc("i1"); if (n) { yaw = 90 * n; } return;
@@ -233,12 +247,12 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
     me.gorunum = gorunum;
     me.ac = function (yeni, kare_) {
       v = yeni; onceki = null; boya = 1; if (K) K.bitti = true; a = kare_ || 0; hed = null; hiz = 0; $$('[data-gor="ic"]', kok)[0].disabled = !v.ic; sh.setAttribute("aria-label", v.ad + ", 360 derece inceleme. Sürükleyin ya da ok tuşlarını kullanın.");
-      K = new Kareler(renk || v.id, function (n) { kirli = true; if (mod === "dis") yukle(n < 24 ? "Araba geliyor… %" + Math.round(n / 24 * 100) : ""); if (n === 24 && !az && !tut && mod === "dis" && hed === null) hiz = 0.36; });
+      var N = sayi(); K = kareler(renk || v.id, function (n) { kirli = true; if (mod === "dis") yukle(n < N ? "Araba geliyor… %" + Math.round(n / N * 100) : ""); if (n === N && !az && !tut && mod === "dis" && hed === null) hiz = 0.36; });
     };
     /* boya değişimi: açı ve dönüş korunur; yeni rengin o açısı gelince eskisinin üstüne yumuşakça biner */
     me.renk = function (id) {
       if (id === (renk || v.id)) return; renk = id; if (mod !== "dis") gorunum("dis"); if (K) { K.bitti = true; if (!onceki) onceki = K; } boya = 0; kirli = true;
-      var ben = K = new Kareler(id, function (n) { kirli = true; if (mod === "dis" && n > 1) yukle(); }, mod24(a));
+      var ben = K = kareler(id, function (n) { kirli = true; if (mod === "dis" && n > 1) yukle(); }, sira_(a));
       setTimeout(function () { if (K === ben && ben.n < 2 && mod === "dis") yukle("Boya geliyor…"); }, 450);
     };
     var goz = new IntersectionObserver(function (g) { gorundu = g[0].isIntersecting; if (gorundu && !K) me.ac(v, arac ? 0 : 23); }, { rootMargin: "400px" }); goz.observe(kok);
