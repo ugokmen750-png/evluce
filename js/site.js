@@ -32,7 +32,7 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
   var burasi = neresi(location.pathname)[0], sakla = function (k, v) { try { sessionStorage.setItem(k, v); } catch (x) { /* özel pencere */ } };
   function perdeKapa(marka, url) {
     if (gidiyor) return; gidiyor = true;
-    var r = V.z[marka], a = V.araba[marka], n = neresi(new URL(url).pathname), oz = n[1] ? { id: n[1], w: n[2], h: n[3] } : a, W = innerWidth, en = Math.min(W * 0.76, 1080);
+    var r = V.z[marka], a = V.araba[marka], W = innerWidth, en = Math.min(W * 0.76, 1080);
     perde.style.setProperty("--r", r[0]); perde.style.setProperty("--ry", r[1]);
     $$(".mlogo", pl).forEach(function (l) { l.classList.toggle("var", l.classList.contains("perde__" + marka)); });
     sakla("perde", marka);
@@ -40,10 +40,9 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
       gsap.set(pi, { translate: "none", x: 0 }); gsap.set(pl, { opacity: 1 });
       gsap.fromTo(perde, { visibility: "visible", opacity: 0 }, { opacity: 1, duration: 0.28, ease: "none", onComplete: function () { location.href = url; } }); return;
     }
-    var koy = function (o) { po.src = kaynak(o.id, "d03"); po.width = o.w; po.height = o.h; }; koy(oz);
+    var koy = function (o) { po.src = kaynak(o.id, "d03"); po.width = o.w; po.height = o.h; }; koy(a);
     var bekle = po.decode ? Promise.race([po.decode().catch(function () {}), new Promise(function (t) { setTimeout(t, 260); })]) : Promise.resolve();
     bekle.then(function () {
-      if (oz !== a && !(po.complete && po.naturalWidth)) koy(a); // o aracın karesi yetişmedi, markanın hazır aracı geçer
       gsap.set(perde, { visibility: "visible" }); gsap.set(po, { visibility: "visible", x: W });
       gsap.timeline({ onComplete: function () { location.href = url; } })
         .fromTo(po, { x: W }, { x: -en * 1.06, duration: 1.05, ease: "power2.inOut" }, 0)
@@ -84,17 +83,14 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
   D.addEventListener("click", function (e) {
     var a = e.target.closest("a[href]"); if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     if (a.target || a.origin !== location.origin || !/(\.html|\/)$/.test(a.pathname) || dosya(a.pathname) === dosya(location.pathname)) return;
+    if (neresi(a.pathname)[1]) return; // araba sayfası perdesiz, doğrudan açılır
     var marka = neresi(a.pathname)[0]; e.preventDefault();
     if (marka === burasi) seritKapa(a.href); else perdeKapa(marka, a.href); // marka değişiyorsa araba, aynı evin içindeyse şeritler
   });
-  D.addEventListener("pointerover", function (e) { // geçecek arabanın karesi tıklamadan önce insin
-    var a = e.target.closest && e.target.closest("a[href]"), n = a && a.origin === location.origin && neresi(a.pathname);
-    if (n && n[1] && n[0] !== burasi) new Image().src = kaynak(n[1], "d03");
-  }, { passive: true });
   addEventListener("pageshow", function (e) { // geri tuşuyla hazır sayfaya dönüş
     if (!e.persisted) return;
-    var once = null; try { once = sessionStorage.getItem("marka"); sessionStorage.removeItem("perde"); } catch (x) { /* özel pencere */ }
-    perdeSifir(); seritSifir(); sakla("marka", burasi); sakla("yer", dosya(location.pathname)); if (!once) return;
+    var once = null, oto = !!neresi(location.pathname)[1]; try { once = oto || sessionStorage.getItem("arac") ? null : sessionStorage.getItem("marka"); sessionStorage.removeItem("perde"); } catch (x) { /* özel pencere */ }
+    perdeSifir(); seritSifir(); sakla("marka", burasi); sakla("yer", dosya(location.pathname)); sakla("arac", oto ? "1" : ""); if (!once) return;
     if (once === burasi) { var n = V.ad[dosya(location.pathname)] || ["Evlüce", "evluce"], c = V.z[n[1]]; serit.style.setProperty("--r", c[0]); serit.style.setProperty("--ry", c[1]); sy.textContent = n[0]; sb.style.setProperty("--n", Math.max(n[0].length, 6)); H.classList.add("seritli"); seritAc(function () {}); return; }
     var r = V.z[burasi]; perde.style.setProperty("--r", r[0]); perde.style.setProperty("--ry", r[1]);
     $$(".mlogo", pl).forEach(function (l) { l.classList.toggle("var", l.classList.contains("perde__" + burasi)); });
@@ -284,7 +280,7 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
       var n = 0; $$(".kart", ar).forEach(function (x) { var o = (!dg[0] || x.dataset.marka === dg[0]) && (!dg[1] || x.dataset.icin.split(" ").indexOf(dg[1]) > -1); x.hidden = !o; if (o && n++ < 8) { var g = $("img", x); if (g) g.loading = "eager"; } });
       $("[data-say]", ar).textContent = n + " model"; $(".bos", ar).hidden = n > 0; palet(dg[0] || "evluce");
       sg.forEach(function (s, i) { $$("button", s).forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.v === dg[i]); }); });
-      if (yaz) { var p = new URLSearchParams(); if (dg[0]) p.set("marka", dg[0]); if (dg[1]) p.set("icin", dg[1]); history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : "")); if (!az) gsap.fromTo($$(".kart:not([hidden])", ar), { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.025, ease: "power3.out", clearProps: "all" }); }
+      if (yaz) { var p = new URLSearchParams(); if (dg[0]) p.set("marka", dg[0]); if (dg[1]) p.set("icin", dg[1]); history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : "")); }
       ScrollTrigger.refresh();
     };
     sg.forEach(function (s, i) { $$("button", s).forEach(function (b) { b.addEventListener("click", function () { dg[i] = b.dataset.v; suz(true); }); if (b.dataset.v && b.dataset.v === q.get(i ? "icin" : "marka")) dg[i] = b.dataset.v; }); });
@@ -354,14 +350,14 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
   $$("[data-isiklar]").forEach(isiklar);
   var dz = $("[data-dizi]"); if (dz) diziBas(dz);
   function basla() {
-    if (az) return;
+    if (az || H.dataset.gorunum === "arac") return; // araba sayfası hazır açılır
     if (dz) diziGir(dz, 0.05);
     gsap.from("[data-gir]", { y: 34, opacity: 0, duration: 0.8, ease: "power3.out", stagger: 0.07, clearProps: "transform,opacity" });
   }
   if (!az) {
     var kur = function () {
       $$("[data-bol]").forEach(function (x) { SplitText.create(x, { type: "lines", mask: "lines", linesClass: "satir", autoSplit: true, onSplit: function (o) { return gsap.from(o.lines, { yPercent: 105, duration: 0.85, ease: "power4.out", stagger: 0.09, scrollTrigger: { trigger: x, start: "top 90%" } }); } }); });
-      $$(".kapilar__izgara,.kartlar,.galeri,.isler,.adresler,.kamlar,.boyalar").forEach(function (g) { if (g.closest(".bolum--ilk")) return; gsap.from(g.children, { y: 70, opacity: 0, duration: 0.9, ease: "power3.out", stagger: 0.07, clearProps: "transform,opacity", scrollTrigger: { trigger: g, start: "top 86%" } }); });
+      $$(".kapilar__izgara,.galeri,.isler,.adresler,.kamlar,.boyalar").forEach(function (g) { if (g.closest(".bolum--ilk")) return; gsap.from(g.children, { y: 70, opacity: 0, duration: 0.9, ease: "power3.out", stagger: 0.07, clearProps: "transform,opacity", scrollTrigger: { trigger: g, start: "top 86%" } }); });
       var gel = function (k, l, o, bas_) { if (l.length) gsap.from(l, Object.assign({ duration: 0.95, ease: "power4.out", stagger: 0.08, scrollTrigger: { trigger: k, start: bas_ || "top 86%" } }, o)); };
       $$(".tur,.pano,.yardim,.soz,.kiyas,.detay__ic,.cagri").forEach(function (p) { gel(p, [p], { y: 110, scale: 0.93, opacity: 0, transformOrigin: "50% 0%", clearProps: "transform,opacity" }); }); // paneller derinden gelir
       $$(".servis .kare,.uygulama figure,.kurucu figure").forEach(function (f) { // fotoğraflar şerit gibi soldan açılır
