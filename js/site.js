@@ -83,6 +83,7 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
 
   /* ── araba dizisi: hepsi imlece doğru döner */
   function diziKur(k) {
+    diziBas(k); if (k.closest(".sahne--ana")) return; // ana sayfada arabalar sabit durur
     var L = $$("[data-oto]", k).map(function (a) { var im = $("img", a), o = { a: a, im: im, id: a.dataset.oto, b: +a.dataset.kare, s: 0, son: +a.dataset.kare, k: {} }; o.k[o.b] = im.src; return o; });
     var hedef = 0, sahne = k.closest(".sahne");
     L.forEach(function (o, i) { setTimeout(function () { [-2, -1, 1, 2].forEach(function (d) { var f = mod24(o.b + d), g = new Image(); g.src = kaynak(o.id, "d" + iki(f)); g.decode().then(function () { o.k[f] = g.src; }, function () {}); o["g" + d] = g; }); }, 900 + i * 160); });
@@ -90,6 +91,23 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
     if (matchMedia("(hover:hover)").matches) { sahne.addEventListener("pointermove", function (e) { hedef = 1 - e.clientX / innerWidth * 2; }, { passive: true }); sahne.addEventListener("pointerleave", function () { hedef = 0; }); }
     else gsap.to({ t: 0 }, { t: 1, duration: 7, repeat: -1, ease: "none", onUpdate: function () { hedef = Math.sin(this.progress() * Math.PI * 2) * 0.9; } });
     gsap.ticker.add(function () { if (scrollY > innerHeight) return; L.forEach(function (o) { var h = hedef * 2; if (o.a.dataset.sinir === "1") h = Math.min(0, h); if (o.a.dataset.sinir === "2") h = Math.max(0, h); o.s += (h - o.s) * 0.075; var f = mod24(o.b + o.s); if (f !== o.son && o.k[f]) { o.im.src = o.k[f]; o.son = f; } }); });
+  }
+  // görsellerin saydam kenarları üst üste biner: imlecin altındaki gerçek araba alfa kanalından bulunur
+  function diziBas(k) {
+    var L = $$("[data-oto]", k).map(function (a) { return { a: a, im: $("img", a), z: +getComputedStyle(a).zIndex || 0 }; }).sort(function (p, q) { return q.z - p.z; });
+    var alfa = function (o) {
+      if (o.d || !o.im.complete || !o.im.naturalWidth) return o.d; var c = D.createElement("canvas"), x; c.width = o.w = 240; c.height = o.h = Math.round(240 * o.im.naturalHeight / o.im.naturalWidth);
+      x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(o.im, 0, 0, o.w, o.h); return (o.d = x.getImageData(0, 0, o.w, o.h).data);
+    };
+    var bul = function (e) {
+      return L.find(function (o) { var r = o.im.getBoundingClientRect(), u = (e.clientX - r.left) / r.width, v = (e.clientY - r.top) / r.height, d; if (u < 0 || v < 0 || u >= 1 || v >= 1) return false; d = alfa(o); return d ? d[(Math.floor(v * o.h) * o.w + Math.floor(u * o.w)) * 4 + 3] > 150 : false; });
+    };
+    var isaret = function (o) { L.forEach(function (x) { x.a.classList.toggle("ustte", x === o); }); k.classList.toggle("basilir", !!o); };
+    if (matchMedia("(hover:hover)").matches) { k.addEventListener("pointermove", function (e) { isaret(bul(e)); }, { passive: true }); k.addEventListener("pointerleave", function () { isaret(null); }); }
+    k.addEventListener("click", function (e) { // klavyeyle basınca koordinat gelmez, bağlantı olduğu gibi çalışır
+      if (!e.detail || !e.isTrusted || !L.every(alfa)) return; var o = bul(e); if (o && o.a.contains(e.target)) return;
+      e.preventDefault(); e.stopPropagation(); if (o) o.a.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, ctrlKey: e.ctrlKey, metaKey: e.metaKey, shiftKey: e.shiftKey }));
+    }, true);
   }
   function diziGir(k, gec) {
     var l = $$("[data-oto]", k), g = innerWidth; if (az) return;
