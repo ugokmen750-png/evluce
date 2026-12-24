@@ -102,7 +102,7 @@ main>.sahne{margin:0 var(--kenar)}
 .sahne__yazi>p:not(.eylem){max-width:40em;margin:16px auto 0;font-size:clamp(1.05rem,1.3vw,1.25rem);line-height:1.5;color:var(--s);text-wrap:pretty}
 .sahne .eylem{justify-content:center;margin-top:20px}
 .isiklar{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-.dizi{position:absolute;left:50%;bottom:0;width:var(--gen,min(112%,212svh));height:0;translate:-50% 0;z-index:2}
+.dizi{position:absolute;left:50%;bottom:0;width:var(--gen,min(112%,230svh - 420px));height:0;translate:-50% 0;z-index:2}
 .dizi__oto{position:absolute;left:var(--x);width:var(--en);bottom:0;margin-bottom:calc(var(--yk)*.42 + 2.6%);translate:0 var(--alt);text-decoration:none;transform-origin:var(--mer) 90%}
 .dizi__oto img{width:100%;user-select:none;-webkit-user-drag:none;transition:scale .5s var(--bk);transform-origin:50% 88%}
 .dizi__oto.ustte img,.dizi__oto:focus-visible img{scale:1.045}
