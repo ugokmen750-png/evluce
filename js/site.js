@@ -347,15 +347,17 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
 
   /* ── açılış: karanlıkta farlar yanar, logo çizilir, sahne açılır */
   function giris(son) {
-    var g = D.createElement("div"), s = $(".sahne--ana"), r = s.getBoundingClientRect(), bitti = false;
+    var g = D.createElement("div"), s = $(".sahne--ana") || $(".sahne"), r = s ? s.getBoundingClientRect() : { top: 0, height: innerHeight }, bitti = false;
     g.className = "giris"; g.innerHTML = '<div class="giris__oto"><img src="' + kaynak("ranger", "d21") + '" alt=""><i class="giris__far"></i><i class="giris__far"></i></div><div class="giris__logo">' + $(".alt__logo").innerHTML + '</div><button class="giris__gec" type="button">Geç</button>';
     var fl = $$(".giris__far", g), im = $("img", g), lg = $(".giris__logo", g), hr = $("svg", lg); hr.removeAttribute("role");
     fl.forEach(function (f, i) { f.style.left = V.far[i][0] + "%"; f.style.top = V.far[i][1] + "%"; f.style.width = "15%"; });
     D.body.appendChild(g); H.classList.remove("acilista"); if (lenis) lenis.stop(); scrollTo(0, 0);
     var bit = function () { if (bitti) return; bitti = true; tl.kill(); if (lenis) lenis.start(); son();
+      if (az) { gsap.to(g, { opacity: 0, duration: 0.4, onComplete: function () { g.remove(); } }); return; }
       gsap.to(lg, { opacity: 0, scale: 1.06, duration: 0.35 }); gsap.fromTo(g, { clipPath: "inset(0px 0px 0px 0px round 0px)" }, { clipPath: "inset(" + (r.top + r.height * 0.5) + "px 50% " + (innerHeight - r.top - r.height * 0.5) + "px 50% round 40px)", duration: 0.85, ease: "expo.inOut", onComplete: function () { g.remove(); } }); };
     var tl = gsap.timeline({ paused: true });
-    tl.set(lg, { opacity: 0 }, 0)
+    if (az) tl.fromTo(lg, { opacity: 0 }, { opacity: 1, duration: 0.6 }, 0.1).add(bit, 1.7); // azaltılmış hareket: logo yalnız belirip kaybolur
+    else tl.set(lg, { opacity: 0 }, 0)
       .to(fl, { opacity: 0.7, duration: 0.05 }, 0.25).to(fl, { opacity: 0.05, duration: 0.07 }, 0.32).to(fl, { opacity: 1, duration: 0.12 }, 0.46)
       .to(im, { filter: "brightness(.34)", duration: 0.5 }, 0.46).fromTo(fl, { scale: 0.7 }, { scale: 2.6, duration: 1.1, ease: "power2.out" }, 0.46)
       .to([im].concat(fl), { opacity: 0.16, duration: 0.5 }, 1.15).set(lg, { opacity: 1 }, 1.1).add(function () { otuz(lg).timeScale(1.35); }, 1.1).fromTo(hr, { scale: 0.94 }, { scale: 1, duration: 1.4, ease: "power2.out" }, 1.1)
@@ -394,6 +396,6 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
   }
   if (H.classList.contains("perdeli")) perdeAc(basla);
   else if (H.classList.contains("seritli")) seritAc(basla);
-  else if (H.classList.contains("acilista") && $(".sahne--ana")) giris(basla);
+  else if (H.classList.contains("acilista")) giris(basla);
   else basla();
 })();
