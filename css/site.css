@@ -492,7 +492,7 @@ dd{margin:0;color:var(--mur2)}
 .mlogo--omoda-jaecoo{--l:url(../logo/omoda-jaecoo.png);aspect-ratio:18}
 
 .bak__yuk:empty{display:none}
-@media(max-width:720px) and (max-height:720px){.sahne--arac .bak:not(.icerde):not(:fullscreen) .bak__alan{margin-bottom:84px}.sahne--arac .bak__ipucu{bottom:124px}}
+@media(max-width:720px) and (max-height:720px){.sahne--arac .bak:not(.icerde):not(:fullscreen) .bak__alan{margin-bottom:84px}.sahne--arac .bak__ipucu{bottom:143px}}
 
 [data-palet="evluce"]{--z:#0C2A63;--i:#2A5FC0;--y:#FFFFFF;--s:#C3D0EC;--v:#F26A1B;--vu:#0A1C44;--yer:#EBF0F8;--kart:#FFFFFF;--mur:#0B1E47;--mur2:#4A5877;--ak:#0C2A63;--aky:#FFFFFF;--hy:#0B1E47}
 [data-palet="gece"]{--z:#081A3D;--i:#173C80;--y:#FFFFFF;--s:#B4C1DD;--v:#F26A1B;--vu:#081A3D;--yer:#050E24;--kart:#0C1D42;--mur:#FFFFFF;--mur2:#B4C1DD;--ak:#F26A1B;--aky:#081A3D;--hy:#0B1E47}
