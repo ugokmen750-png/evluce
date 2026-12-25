@@ -343,7 +343,7 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
 
   /* ── kurucu: yıl sayacı döner */
   var om = $("[data-omur]");
-  if (om) { var hane = $$(".omur__yil i", om), yil = function (y) { String(y).split("").forEach(function (c, i) { hane[i].style.translate = "0 " + -c + "em"; }); }; yil(1997); $$("[data-yil]", om).forEach(function (x) { ScrollTrigger.create({ trigger: x, start: "top 55%", end: "bottom 55%", onToggle: function (s) { if (s.isActive) yil(x.dataset.yil); } }); }); }
+  if (om) { var hane = $$(".omur__yil i", om), yil = function (y) { String(y).split("").forEach(function (c, i) { hane[i].style.translate = "0 " + -c + "em"; }); }; yil(1997); var yl = $$("[data-yil]", om), sonYil = "1997", bakYil = function () { var y = "1997"; yl.forEach(function (x) { if (x.getBoundingClientRect().top < innerHeight * 0.55) y = x.dataset.yil; }); if (y !== sonYil) yil(sonYil = y); }; ScrollTrigger.create({ trigger: om, start: "top bottom", end: "bottom top", onUpdate: bakYil, onRefresh: bakYil, onLeave: bakYil }); }
 
   /* ── açılış: karanlıkta farlar yanar, logo çizilir, sahne açılır */
   function giris(son) {

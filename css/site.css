@@ -343,15 +343,23 @@ dd{margin:0;color:var(--mur2)}
 .kurucu__gorev{font-weight:700;margin:20px 0 12px}
 .kurucu figure{align-self:stretch;position:relative;min-height:320px}
 .kurucu figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;-webkit-mask:linear-gradient(90deg,transparent,#000 26%);mask:linear-gradient(90deg,transparent,#000 26%)}
-.omur{display:grid;grid-template-columns:.9fr 1fr;gap:clamp(24px,6vw,110px)}
+.omur{overflow-x:clip;display:grid;grid-template-columns:.9fr 1fr;gap:clamp(24px,6vw,110px)}
 .omur__yil{position:sticky;top:calc(50svh - .5em);align-self:start;height:1em;overflow:hidden;display:flex;font:700 clamp(6rem,17vw,17rem)/1 Barlow,sans-serif;letter-spacing:-.04em;color:var(--ak)}
 .omur__yil span{display:block;height:1em;overflow:hidden}
-.omur__yil i{display:block;font-style:normal;transition:translate .8s var(--bk)}
+.omur__yil i{display:block;text-align:center;font-style:normal;transition:translate .8s var(--bk)}
 .omur__liste article{padding:12vh 0}
 .omur__liste article:first-child{padding-top:6vh}
 .omur__kisa{display:none;font:700 3.6rem/1 Barlow,sans-serif;color:var(--ak)}
 .omur__liste .buyuk{margin-top:16px}
 .omur__liste .kare{margin-top:26px;aspect-ratio:3/2}
+.gorev{display:grid;grid-template-columns:.9fr 1fr;gap:clamp(24px,6vw,110px);align-items:start}
+.gorev .buyuk{margin-top:16px}
+.gorev dl{margin:0}
+.gorev dl div{padding:22px 0;border-bottom:1px solid color-mix(in srgb,currentColor 16%,transparent)}
+.gorev dl div:first-child{padding-top:0}
+.gorev dl div:last-child{border:0}
+.gorev dt{margin:0;font:600 clamp(1.4rem,2vw,2rem)/1.15 Barlow,sans-serif}
+.gorev dd{margin:6px 0 0;color:var(--mur2)}
 .soz blockquote{font:600 clamp(1.8rem,3.7vw,3.7rem)/1.12 Barlow,sans-serif;letter-spacing:-.01em;text-wrap:balance}
 .soz figcaption{margin-top:22px;color:var(--mur2)}
 
@@ -511,6 +519,7 @@ dd{margin:0;color:var(--mur2)}
   .renkler__ad span:not(:empty)::before{content:"· "}
   .renkler__dizi{display:flex;gap:8px;max-width:100%;overflow-x:auto;scrollbar-width:none;padding:6px 14px}
   .renkler button{flex:none}
+  .gorev{grid-template-columns:1fr}
   .omur{display:block}.omur__yil{display:none}.omur__kisa{display:block}.omur__liste article{padding:34px 0}
   .uygulama{grid-template-columns:1fr}.uygulama .kare:last-child{aspect-ratio:3/2}
   .boyalar{grid-template-columns:1fr 1fr}
