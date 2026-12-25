@@ -158,14 +158,16 @@ main>.sahne{margin:0 var(--kenar)}
 .bak__alan canvas,.kup{position:absolute;inset:0;width:100%;height:100%;max-width:none}
 .icerde .bak__alan{background:#0b0d12;touch-action:none}
 .kup{overflow:hidden}
-.kup__ic{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}
-.kup__ic img{position:absolute;width:1025px;height:1025px;max-width:none;left:-512.5px;top:-512.5px;backface-visibility:hidden;pointer-events:none}
-.kup__on{transform:translateZ(-512px)}
-.kup__sag{transform:rotateY(-90deg) translateZ(-512px)}
-.kup__arka{transform:rotateY(180deg) translateZ(-512px)}
-.kup__sol{transform:rotateY(90deg) translateZ(-512px)}
-.kup__ust{transform:rotateX(-90deg) translateZ(-512px)}
-.kup__alt{transform:rotateX(90deg) translateZ(-512px)}
+.kup__ic{--kupb:1025px;--kupk:-512.5px;--kupz:-512px;position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}
+.kup__ic img{position:absolute;width:var(--kupb);height:var(--kupb);max-width:none;left:var(--kupk);top:var(--kupk);backface-visibility:hidden;pointer-events:none}
+.kup__on{transform:translateZ(var(--kupz))}
+.kup__sag{transform:rotateY(-90deg) translateZ(var(--kupz))}
+.kup__arka{transform:rotateY(180deg) translateZ(var(--kupz))}
+.kup__sol{transform:rotateY(90deg) translateZ(var(--kupz))}
+.kup__ust{transform:rotateX(-90deg) translateZ(var(--kupz))}
+.kup__alt{transform:rotateX(90deg) translateZ(var(--kupz))}
+/* geniş ekranda yüzler tam çözünürlükte çizilsin; küçük kutuda tarayıcı görseli küçültüp geri büyütüyor (piksel) */
+@media(min-width:800px){.kup__ic{--kupb:2050px;--kupk:-1025px;--kupz:-1024px}}
 .bak__ipucu{white-space:nowrap;position:absolute;left:50%;bottom:18px;translate:-50% 0;display:flex;gap:9px;align-items:center;padding:9px 18px;border-radius:99px;background:#fff;color:#0B1E47;font-weight:700;font-size:.95rem;pointer-events:none;transition:opacity .4s}
 .bak__ipucu.git{opacity:0}
 .bak__yuk{position:absolute;left:50%;top:22px;translate:-50% 0;z-index:4;padding:10px 18px;border-radius:99px;background:rgb(11 13 18/.78);color:#fff;font-weight:700;font-size:.95rem;white-space:nowrap;pointer-events:none}

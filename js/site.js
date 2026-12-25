@@ -226,7 +226,7 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
     function don(f) { var d = ((f - a) % 24 + 24) % 24; if (d > 12) d -= 24; hiz = 0; hed = a + d; if (az) { a = hed; hed = null; } kirli = true; }
     function bak_(y, p) { var d = ((y - yaw) % 360 + 360) % 360; if (d > 180) d -= 360; hy = hp = 0; yh = yaw + d; ph = p; if (az) { yaw = yh; pit = p; yh = null; } kirli = true; }
     function kupAc(g) {
-      var j = ++jeton; on_ = g; yukle("Kapı açılıyor…"); kup.style.opacity = 0; yh = null; yaw = 0; pit = g === "i5" ? -8 : v.egim || -15; hy = hp = 0;
+      var j = ++jeton; on_ = g; yukle("Kapı açılıyor…"); kup.style.opacity = 0; yh = null; yaw = 0; pit = g === "i5" ? -8 : -15; hy = hp = 0;
       Promise.all(yuz.map(function (m, i) { m.src = kaynak(v.id, g + i); return Promise.race([m.decode().catch(function () {}), new Promise(function (r) { var t = function () { setTimeout(r, 500); }; if (m.complete) t(); else m.onload = m.onerror = t; })]); })).then(function () { if (j !== jeton) return; yukle(); kirli = true; if (az) { kup.style.opacity = 1; return; } gsap.fromTo(kup, { opacity: 0 }, { opacity: 1, duration: 0.5 }); z = 1.5; zh = 1; });
     }
     function turDon(f) { var d = ((f - ta) % 36 + 36) % 36; if (d > 18) d -= 36; tv = 0; th = ta + d; if (az) { ta = th; th = null; } kirli = true; }
@@ -241,7 +241,7 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
         if (!az) z = 1.25; return;
       }
       if (mod === "kup") {
-        var l = [["Ön konsol", [0, v.egim || -15]], ["Yolcu tarafı", [70, -12]], ["Arka taraf", [180, -14]], ["Tavan", [0, 55]]]; if (v.yolcu) l.push(["Arka koltuktan", "i5"]);
+        var l = [["Ön konsol", [0, -15]], ["Yolcu tarafı", [70, -12]], ["Arka taraf", [180, -14]], ["Tavan", [0, 55]]]; if (v.yolcu) l.push(["Arka koltuktan", "i5"]);
         aciYaz(l, function (x) { if (x === "i5") kupAc("i5"); else if (on_ === "i5") kupAc("i1"); else bak_(x[0], x[1]); }); kupAc("i1"); if (n) { yaw = 90 * n; } return;
       }
       aciYaz(v.foto.map(function (f, i) { return [v.etiket[i], i]; }), function (i) { if (i !== fi) fotoGec(1, i, 0); }); fi = n || 0; fx = 0; F = []; gecis = 1; acBas(); yukle("Kapı açılıyor…"); var j = jeton;
