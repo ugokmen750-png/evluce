@@ -208,6 +208,17 @@ main>.sahne{margin:0 var(--kenar)}
 .cagri{display:grid;gap:12px;padding:clamp(22px,2.2vw,34px);border-radius:var(--kose);background:var(--kart)}
 .cagri p{font:600 1.45rem/1.2 Barlow,sans-serif;margin-bottom:8px;text-wrap:balance}
 .cagri .baglanti{justify-self:center}
+.teknik__ic{display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);gap:clamp(24px,4vw,72px);align-items:start;margin-top:36px}
+.teknik__tablo{overflow-x:auto}
+.teknik table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.teknik th,.teknik td{padding:15px 18px 15px 0;text-align:left;vertical-align:baseline;border-bottom:1px solid color-mix(in srgb,var(--mur) 18%,transparent)}
+.teknik thead th{font:600 1.25rem/1.2 Barlow,sans-serif;border-bottom:3px solid var(--b)}
+.teknik tbody th,.teknik dt{font-weight:500;color:var(--mur2)}
+.teknik td,.teknik dd{font-weight:700;margin:0}
+.teknik__olcu{margin:0;padding:clamp(14px,1.4vw,22px) clamp(22px,2.2vw,34px);border-radius:var(--kose);background:var(--kart)}
+.teknik__olcu div{display:flex;justify-content:space-between;gap:18px;padding:13px 0}
+.teknik__olcu div+div{border-top:1px solid color-mix(in srgb,var(--mur) 14%,transparent)}
+.teknik__olcu div{align-items:baseline}.teknik__olcu dt,.teknik__olcu dd{margin:0;padding:0}.teknik__olcu dd{text-align:right}
 .detay__ic{display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);gap:clamp(20px,3vw,52px);align-items:center;margin:36px calc(var(--ic)*-1) 0}
 .detay__sahne{position:relative;aspect-ratio:8/5;border-radius:var(--kose);overflow:hidden;background:#0b0d12;isolation:isolate;cursor:zoom-in}
 .detay__sahne img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;visibility:hidden}
@@ -484,6 +495,7 @@ dd{margin:0;color:var(--mur2)}
   .kartlar--2,.kartlar--3,.kartlar--4{grid-template-columns:1fr}
   .kamlar{grid-template-columns:1fr}
   .is,.is--0,.is--1{grid-column:span 6}
+  .teknik__ic{grid-template-columns:minmax(0,1fr)}.teknik table{min-width:var(--mw)}.teknik tbody th,.teknik thead th:first-child{position:sticky;left:0;background:var(--yer)}
   .detay__ic{grid-template-columns:1fr;gap:10px}.detay__liste{padding:0 var(--ic)}
   .firsat__ic{flex-wrap:wrap}
   .suz{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc((var(--kenar) + var(--ic))*-1);padding-inline:calc(var(--kenar) + var(--ic))}
