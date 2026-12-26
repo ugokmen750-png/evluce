@@ -210,13 +210,13 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
         var g = F[fi]; if (!g) return; var r = cv.width / sh.clientWidth, yol = (g.width * Math.max(cv.width / g.width, cv.height / g.height) * 1.12 * z - cv.width) / 2 / r; fh = -dx / Math.max(yol, 60); fx += fh;
         if (Math.abs(fx) > 1) { tut.tas += Math.abs(dx); fx = Math.sign(fx); if (tut.tas > 70) { tut.tas = 0; fotoGec(Math.sign(fx)); } }
         fh = Math.max(-0.05, Math.min(0.05, fh));
-      } else { hiz = dx / sh.clientWidth * 26 / Math.sqrt(z); a += hiz; hiz = Math.max(-0.7, Math.min(0.7, hiz)); }
+      } else { hiz = -dx / sh.clientWidth * 26 / Math.sqrt(z); /* kare arttıkça yakın yüz sola gider; araç parmağı izlesin */ a += hiz; hiz = Math.max(-0.7, Math.min(0.7, hiz)); }
       kirli = true;
     });
     ["pointerup", "pointercancel", "lostpointercapture"].forEach(function (t) { sh.addEventListener(t, function () { tut = null; if (az) hiz = hy = hp = fh = tv = 0; }); });
     sh.addEventListener("keydown", function (e) {
       var y = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key];
-      if (y) { var he = hed; e.preventDefault(); ipu.classList.add("git"); hed = yh = th = null; if (mod === "tur") ta += y[0]; else if (mod === "kup") { yaw += y[0] * 9; pit = Math.max(-80, Math.min(80, pit + y[1] * 7)); } else if (mod === "foto") { if (y[0]) { if (Math.abs(fx + y[0] * 0.25) > 1.01) fotoGec(y[0]); else fx += y[0] * 0.25; } } else if (v.dur) don(v.dur[(durak(he === null ? a : he) + y[0] + v.dur.length) % v.dur.length]); else a += y[0]; kirli = true; }
+      if (y) { var he = hed; e.preventDefault(); ipu.classList.add("git"); hed = yh = th = null; if (mod === "tur") ta += y[0]; else if (mod === "kup") { yaw += y[0] * 9; pit = Math.max(-80, Math.min(80, pit + y[1] * 7)); } else if (mod === "foto") { if (y[0]) { if (Math.abs(fx + y[0] * 0.25) > 1.01) fotoGec(y[0]); else fx += y[0] * 0.25; } } else if (v.dur) don(v.dur[(durak(he === null ? a : he) - y[0] + v.dur.length) % v.dur.length]); else a -= y[0]; kirli = true; }
       if (e.key === "+" || e.key === "=") yak(1); if (e.key === "-") yak(-1);
     });
     var yak = function (d) { zh = Math.max(mod === "kup" ? 0.8 : 1, Math.min(2, zh + d * 0.25)); };
