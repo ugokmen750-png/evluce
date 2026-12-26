@@ -338,6 +338,10 @@ window.EVLUCE={"far":[[34.2,39.5],[65.8,39.5]],"tel":"0364 235 02 12","wa":"9054
     });
   }
 
+  /* ── servis: marka seçilince garanti sahnesi o markanın rengiyle açılır */
+  var gr = $("[data-garanti]");
+  if (gr) $$("[data-g]", gr).forEach(function (b, i, l) { b.addEventListener("click", function () { if (b.getAttribute("aria-pressed") === "true") return; bas(l, b); $$("[data-gp]", gr).forEach(function (p) { p.hidden = p.dataset.gp !== b.dataset.g; p.classList.toggle("gel", !p.hidden); }); ScrollTrigger.refresh(); }); });
+
   /* ── videolar */
   $$("[data-video]").forEach(function (v) { if (az) { v.controls = true; return; } new IntersectionObserver(function (g) { if (g[0].isIntersecting) { var p = v.play(); if (p) p.catch(function () {}); } else v.pause(); }, { rootMargin: "120px" }).observe(v); });
 
